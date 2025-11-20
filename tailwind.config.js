@@ -17,6 +17,8 @@ module.exports = {
           light: '#decea7',
           medium: '#937C50',
           dark: '#231C18',
+          gold: '#d7a33e',
+          brown: '#ac703e',
           red: '#FF5942',
           green: '#41B883'
         }

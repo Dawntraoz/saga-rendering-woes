@@ -1,22 +1,23 @@
 <template>
-  <article :id="item.slug" class="flex flex-wrap gap-4 py-8 items-center justify-center">
-    <figure class="w-full md:w-2/4">
+  <article :id="item.slug" class="flex flex-col items-center justify-center mt-64">
+    <figure class="w-full">
       <img
         v-if="item.character?.illustration"
         height="250"
         width="250"
-        class="mx-auto w-2/3 md:w-auto"
+        class="mx-auto w-[250px] h-[250px]"
         :src="item.character.illustration"
         :alt="`${item.character.name} illustration`"
         loading="lazy"
       />
     </figure>
-    <h2 class="w-5/6 md:w-2/5 text-2xl md:text-4xl flex flex-col items-center md:items-start gap-4">
-      {{ item.title }}
-      <NuxtLink :to="`/slide/${item.slug}`" class="focus-visible:outline-none focus-visible:text-white">
-        <ion-icon name="duplicate-outline" size="large"></ion-icon>
-      </NuxtLink>
-    </h2>
+    <NuxtLink :to="`/slide/${item.slug}#${item.slug}`" class="focus-visible:outline-none focus-visible:text-white">
+      <h2 class="grid grid-cols-[0px_1fr_0px] items-end justify-items-center text-2xl uppercase">
+        <span class="-mr-8 w-24 h-16 bg-contain bg-no-repeat bg-left-bottom" style="background-image: url('/illustrations/half-bottom-text-artwork.svg')"></span>
+        <span class="pb-1.5">{{ item.title }}</span>
+        <span class="-ml-8 w-24 h-16 bg-contain bg-no-repeat bg-right-bottom -scale-x-100" style="background-image: url('/illustrations/half-bottom-text-artwork.svg')"></span>
+      </h2>
+    </NuxtLink>
   </article>
 </template>
 
@@ -25,13 +26,3 @@ defineProps({
   item: Object
 })
 </script>
-
-<style scoped>
-.left-line {
-  @apply md:before:absolute md:before:left-1/2 md:before:w-12 md:before:h-1 md:before:bg-woes-light md:before:rounded-full;
-}
-
-.right-line {
-  @apply md:after:absolute md:after:right-1/2 md:after:w-12 md:after:h-1 md:after:bg-woes-light md:after:rounded-full;
-}
-</style>

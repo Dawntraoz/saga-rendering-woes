@@ -10,6 +10,9 @@ export default defineNuxtConfig({
       htmlAttrs: {
         lang: 'en',
       },
+      link: [
+        { rel: 'preload', as: 'font', href: '/fonts/Sofia_Sans_Extra_Condensed/SofiaSansExtraCondensed-VariableFont_wght.ttf', type: 'font/ttf', crossorigin: 'anonymous' }
+      ],
       script: [
         { src: 'https://unpkg.com/ionicons@latest/dist/ionicons.js', body: true }
       ]

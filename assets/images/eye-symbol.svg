@@ -1,0 +1,47 @@
+<?xml version="1.0" standalone="no"?>
+<svg id="eye-symbol" width="284" height="284" viewBox="0 0 284 284" fill="none" xmlns="http://www.w3.org/2000/svg" style="max-width: 100%; max-height: 100%;">
+<path d="M51.1199 234.016C98.1509 116.635 158.458 133.821 268.664 170.968" stroke="url(#paint0_linear_178_16)" stroke-width="15.904" stroke-dasharray="0,0,0,265.791015625"><animate attributeType="XML" attributeName="stroke-dasharray" repeatCount="indefinite" dur="2.7777777777777777s" values="0,0,0,265.791015625; 
+          0,132.8955078125,132.8955078125,0; 
+          265.791015625,0,0,0" keyTimes="0; 0.5; 1" fill="freeze"></animate></path>
+<path d="M273.208 160.745C140.262 116.13 68.0956 94.8549 10.2239 168.697" stroke="url(#paint1_linear_178_16)" stroke-width="15.904" stroke-dasharray="0,0,0,284.4012145996094"><animate attributeType="XML" attributeName="stroke-dasharray" repeatCount="indefinite" dur="2.7777777777777777s" values="0,0,0,284.4012145996094; 
+          0,142.2006072998047,142.2006072998047,0; 
+          284.4012145996094,0,0,0" keyTimes="0; 0.5; 1" fill="freeze"></animate></path>
+<path d="M275.48 159.843C137.915 81.7722 102.24 67.0241 31.2399 72.7042" stroke="url(#paint2_linear_178_16)" stroke-width="15.904" stroke-dasharray="0,0,0,264.05780029296875"><animate attributeType="XML" attributeName="stroke-dasharray" repeatCount="indefinite" dur="2.7777777777777777s" values="0,0,0,264.05780029296875; 
+          0,132.02890014648438,132.02890014648438,0; 
+          264.05780029296875,0,0,0" keyTimes="0; 0.5; 1" fill="freeze"></animate></path>
+<path d="M177 12C193.142 73.6674 211.331 103.736 269.016 143.776" stroke="url(#paint3_linear_178_16)" stroke-width="15.904" stroke-dasharray="0,0,0,165.35215759277344"><animate attributeType="XML" attributeName="stroke-dasharray" repeatCount="indefinite" dur="2.7777777777777777s" values="0,0,0,165.35215759277344; 
+          0,82.67607879638672,82.67607879638672,0; 
+          165.35215759277344,0,0,0" keyTimes="0; 0.5; 1" fill="freeze"></animate></path>
+<circle cx="142" cy="142" r="134.048" stroke="url(#paint4_linear_178_16)" stroke-width="15.904" stroke-dasharray="0,0,0,841.9081420898438"><animate attributeType="XML" attributeName="stroke-dasharray" repeatCount="indefinite" dur="2.7777777777777777s" values="0,0,0,841.9081420898438; 
+          0,420.9540710449219,420.9540710449219,0; 
+          841.9081420898438,0,0,0" keyTimes="0; 0.5; 1" fill="freeze"></animate></circle>
+<circle cx="190.848" cy="213.568" r="32.944" stroke="url(#paint5_linear_178_16)" stroke-width="24.992" stroke-dasharray="0,0,0,206.6588897705078"><animate attributeType="XML" attributeName="stroke-dasharray" repeatCount="indefinite" dur="2.7777777777777777s" values="0,0,0,206.6588897705078; 
+          0,103.3294448852539,103.3294448852539,0; 
+          206.6588897705078,0,0,0" keyTimes="0; 0.5; 1" fill="freeze"></animate></circle>
+<defs>
+<linearGradient id="paint0_linear_178_16" x1="159.892" y1="143.817" x2="194.426" y2="267.436" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D7A33E"></stop>
+<stop offset="1" stop-color="#AC703E"></stop>
+</linearGradient>
+<linearGradient id="paint1_linear_178_16" x1="141.716" y1="120.482" x2="150.383" y2="190.647" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D7A33E"></stop>
+<stop offset="1" stop-color="#AC703E"></stop>
+</linearGradient>
+<linearGradient id="paint2_linear_178_16" x1="153.36" y1="72.1987" x2="182.938" y2="194.538" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D7A33E"></stop>
+<stop offset="1" stop-color="#AC703E"></stop>
+</linearGradient>
+<linearGradient id="paint3_linear_178_16" x1="223.008" y1="12.8715" x2="319.624" y2="113.67" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D7A33E"></stop>
+<stop offset="1" stop-color="#AC703E"></stop>
+</linearGradient>
+<linearGradient id="paint4_linear_178_16" x1="142" y1="1.87823" x2="334.672" y2="289.745" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D7A33E"></stop>
+<stop offset="1" stop-color="#AC703E"></stop>
+</linearGradient>
+<linearGradient id="paint5_linear_178_16" x1="190.848" y1="168.729" x2="252.503" y2="260.847" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D7A33E"></stop>
+<stop offset="1" stop-color="#AC703E"></stop>
+</linearGradient>
+</defs>
+<setting>{"type":"direct","speed":18,"random":1,"shift":1,"size":1,"rupture":50}</setting></svg>
